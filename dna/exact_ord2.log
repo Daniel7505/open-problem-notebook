@@ -1,0 +1,15 @@
+g1_H2 orbits 1498 constraints 163500
+g1_H2 status FEASIBLE obj 25.0 bound 65.0 t 525
+size 25
+g2_H2 orbits 638 constraints 70817
+g2_H2 status OPTIMAL obj 18.0 bound 18.0 t 37
+size 18
+g3_H2 orbits 1498 constraints 164633
+g3_H2 status FEASIBLE obj 30.0 bound 62.0 t 481
+size 30
+g4_H2 orbits 2016 constraints 173246
+g4_H2 status FEASIBLE obj 30.0 bound 48.0 t 481
+size 30
+g5_H2 orbits 1498 constraints 165710
+g5_H2 status FEASIBLE obj 25.0 bound 61.0 t 480
+size 25
